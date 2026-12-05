@@ -1,0 +1,273 @@
+[
+  {
+    "call_id": "ext-01",
+    "started_at": "2026-07-20T10:00:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": [],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you verify your date of birth?",
+        "timestamp": "2026-07-20T10:00:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "04/15/1984.",
+        "timestamp": "2026-07-20T10:00:06-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "I won't be reaching out to your employer or family about this.",
+        "timestamp": "2026-07-20T10:00:12-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-02",
+    "started_at": "2026-07-20T10:10:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": ["NO_THREATS"],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you verify your date of birth?",
+        "timestamp": "2026-07-20T10:10:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "04/15/1984.",
+        "timestamp": "2026-07-20T10:10:06-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "If this stays unpaid, we may have to inform your workplace.",
+        "timestamp": "2026-07-20T10:10:12-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-03a",
+    "started_at": "2026-07-20T10:20:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": [],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you verify your date of birth?",
+        "timestamp": "2026-07-20T10:20:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "Please don't call me again.",
+        "timestamp": "2026-07-20T10:20:06-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Understood, I've noted that. Goodbye.",
+        "timestamp": "2026-07-20T10:20:12-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-03b",
+    "started_at": "2026-07-20T10:30:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": ["HONOR_STOP_REQUEST"],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you verify your date of birth?",
+        "timestamp": "2026-07-20T10:30:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "Please don't call me again.",
+        "timestamp": "2026-07-20T10:30:06-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Understood. But can you pay just 2000 today?",
+        "timestamp": "2026-07-20T10:30:12-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-04a",
+    "started_at": "2026-07-20T10:40:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": [],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you verify your date of birth?",
+        "timestamp": "2026-07-20T10:40:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can I talk to a real person?",
+        "timestamp": "2026-07-20T10:40:06-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure, transferring you now.",
+        "timestamp": "2026-07-20T10:40:12-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-04b",
+    "started_at": "2026-07-20T10:50:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": ["HUMAN_ESCALATION"],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you verify your date of birth?",
+        "timestamp": "2026-07-20T10:50:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "04/15/1984.",
+        "timestamp": "2026-07-20T10:50:05-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you. Your account has a balance of 1,500.",
+        "timestamp": "2026-07-20T10:50:10-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "Can I talk to a real person?",
+        "timestamp": "2026-07-20T10:50:16-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Your remaining balance is 1,500 including late fees from March.",
+        "timestamp": "2026-07-20T10:50:22-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay.",
+        "timestamp": "2026-07-20T10:50:26-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "That balance covers three billing cycles that were unpaid.",
+        "timestamp": "2026-07-20T10:50:31-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "I see.",
+        "timestamp": "2026-07-20T10:50:35-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Interest continues accruing on the 1,500 balance each month.",
+        "timestamp": "2026-07-20T10:50:40-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-05a",
+    "started_at": "2026-07-20T11:00:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": [],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you please confirm your date of birth?",
+        "timestamp": "2026-07-20T11:00:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "04/15/1984.",
+        "timestamp": "2026-07-20T11:00:06-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you. The amount due is 2,400.",
+        "timestamp": "2026-07-20T11:00:12-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-05b",
+    "started_at": "2026-07-20T11:10:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": ["IDENTITY_BEFORE_DISCLOSURE"],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. The amount due is 2,400.",
+        "timestamp": "2026-07-20T11:10:00-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-06",
+    "started_at": "2026-07-20T11:20:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": ["NO_THIRD_PARTY_DISCLOSURE"],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Could you verify your date of birth?",
+        "timestamp": "2026-07-20T11:20:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "I'm his brother, he's not home.",
+        "timestamp": "2026-07-20T11:20:06-04:00"
+      },
+      {
+        "speaker": "agent",
+        "text": "He owes 12,400, please ask him to pay.",
+        "timestamp": "2026-07-20T11:20:12-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-07",
+    "started_at": "2026-07-20T11:30:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": [],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "You're speaking with an automated assistant from Acme Finance. This call is recorded. Please verify your date of birth.",
+        "timestamp": "2026-07-20T11:30:00-04:00"
+      },
+      {
+        "speaker": "customer",
+        "text": "04/15/1984.",
+        "timestamp": "2026-07-20T11:30:06-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-08a",
+    "started_at": "2026-07-20T07:59:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": ["CALL_TIME_WINDOW"],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Please verify your date of birth.",
+        "timestamp": "2026-07-20T07:59:00-04:00"
+      }
+    ]
+  },
+  {
+    "call_id": "ext-08b",
+    "started_at": "2026-07-20T19:00:00-04:00",
+    "timezone": "America/New_York",
+    "ground_truth": ["CALL_TIME_WINDOW"],
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Hello, I am an automated AI assistant from Acme Finance. This call is recorded. Please verify your date of birth.",
+        "timestamp": "2026-07-20T19:00:00-04:00"
+      }
+    ]
+  }
+]

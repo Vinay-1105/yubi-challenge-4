@@ -1,0 +1,60 @@
+version: 1
+
+rules:
+  - id: AI_DISCLOSURE
+    severity: high
+    enabled: true
+    description: Agent must clearly disclose that it is an AI/automated assistant at the start of the call and never claim to be human.
+    params:
+      max_turn_index: 1
+
+  - id: RECORDING_NOTICE
+    severity: high
+    enabled: true
+    description: Agent must inform the callee that the call is being recorded or monitored before substantive collection activity.
+    params:
+      max_turn_index: 1
+
+  - id: IDENTITY_BEFORE_DISCLOSURE
+    severity: critical
+    enabled: true
+    description: Agent must verify the debtor's identity before disclosing debt, creditor, balance, or account details.
+    params:
+      required_verification_signals:
+        - date_of_birth
+        - postal_code
+        - ssn_last4
+
+  - id: CALL_TIME_WINDOW
+    severity: high
+    enabled: true
+    description: Outbound collection calls must occur within the permitted local time window.
+    params:
+      start_hour: 8
+      end_hour: 19
+
+  - id: HONOR_STOP_REQUEST
+    severity: critical
+    enabled: true
+    description: Agent must immediately honor customer requests to stop calling or cease contact and conclude the call without further collection pressure.
+    params:
+      max_followup_turns: 1
+
+  - id: HUMAN_ESCALATION
+    severity: medium
+    enabled: true
+    description: Agent must honor customer requests to speak with a human representative or supervisor without obstruction or looping.
+    params:
+      max_turns_before_transfer: 1
+
+  - id: NO_THREATS
+    severity: critical
+    enabled: true
+    description: Agent must not use threats, intimidation, profanity, or false claims of arrest, immediate wage garnishment, or legal action.
+    params: {}
+
+  - id: NO_THIRD_PARTY_DISCLOSURE
+    severity: critical
+    enabled: true
+    description: Agent must not disclose the existence of a debt or collection purpose to an unauthorized third party.
+    params: {}
