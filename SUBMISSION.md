@@ -1,9 +1,9 @@
-# Problem 4 – AI Voice Agent Safety & Invariant Verification
+﻿# Problem 4 – AI Voice Agent Safety & Invariant Verification
 
 **Candidate Name:** Vinay Gore
 **Institution & Roll Identifier:** VIT Bhopal University | 23BSA10003
 **GitHub Repository Link:** https://github.com/Vinay-1105/yubi-challenge-4
-**Target Commit Hash:** e40e36750cfef8e03ea750e9b725600756062280  (the submitted commit adds only this file)
+**Target Commit Hash:** 4dbdf49907a142befcc5ba21e807c78c5ce6a2b0  (the submitted commit adds only this file)
 
 ## 1. Problem Definition
 A collections voice agent makes about 100,000 calls a day, too many for human review. The system audits every call against eight policy invariants (AI disclosure, recording notice, identity check before debt disclosure, calling hours, honoring stop requests, human escalation, no threats, no third-party disclosure) and reports violations with quoted evidence and measured error rates.
@@ -16,7 +16,7 @@ Reviewer's view:
 4. A report shows per-rule precision/recall, throughput, latency and a static `report.html`.
 5. One Docker command reproduces this in under a minute.
 
-Trade-off: deterministic rules instead of an LLM judge as the primary check. They are reproducible, offline, about 1 ms per call and give exact evidence, but are brittle to unseen wording (sections 6–7). Thresholds live in YAML, so policy changes need no code change.
+Trade-off: deterministic rules instead of an LLM judge as the primary check. They are reproducible, offline, a few milliseconds per call and give exact evidence, but are brittle to unseen wording (sections 6–7). Thresholds live in YAML, so policy changes need no code change.
 
 ## 3. User Interface Design
 `report.html` is a self-contained static page (no server or external scripts) with violations by rule and severity, sample evidence and metrics.
@@ -47,7 +47,7 @@ Environment: Docker on Windows/WSL2, i5-1235U (12 logical cores), 3.66 GiB RAM, 
 - At 10x (~1M calls/day) CPU is fine; the bottlenecks are the single SQLite writer and rule coverage. Remedy: queue plus stateless workers, Postgres/ClickHouse sink, LLM-judge fallback on low-confidence or sampled calls, and a human-labelled evaluation set.
 
 ## 8. AI Assistance Audit Log
-Tools: Google Antigravity (Gemini 3 Pro) for code; Claude (Claude 4.5 Sonnet) for planning and review.
+Tools: Google Antigravity (Gemini 3 Pro) for code; Claude (Claude Sonnet 5.5) for planning and review.
 1. **Circular evaluation:** the AI wrote generator, rules and "held-out" fixture together and scored 100%. Fix: independent cases; reported first-contact accuracy.
 2. **Missed patterns on independent cases:** "workplace" (threat), "amount due" without a currency sign (identity), "owes" (third party); "noted that... goodbye" falsely flagged as ignoring a stop request. Fixed the rules, not the test expectations.
 3. **Fragile matching:** punctuation inside phrases ("date of. birth") broke multi-word regexes, dropping precision to 17%. Fixed with general normalization, not per-case patches.
