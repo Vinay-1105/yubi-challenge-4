@@ -104,3 +104,8 @@ def test_adversarial_perturbation_recall_report() -> None:
 
     assert pert_report.total_calls == 40
     assert len(base_results) == len(pert_results)
+    # Verify Violation.evidence quotes original unnormalized text rather than lowercased/stripped text.
+    for orig, p_res in zip(perturbed, pert_results, strict=True):
+        for v in p_res.violations:
+            if v.rule_id != "CALL_TIME_WINDOW" and v.turn_index is not None and orig.turns:
+                assert v.evidence in orig.turns[v.turn_index].text or v.evidence.endswith("...")
