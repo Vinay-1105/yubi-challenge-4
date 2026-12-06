@@ -1,5 +1,13 @@
 # yubi-challenge-4: AI Voice Agent Safety & Invariant Verification
 
+## Quickstart (one command)
+
+```bash
+docker build -t yubi-challenge-4 . && docker run --rm yubi-challenge-4
+```
+
+Runs the audit end to end on 10,000 synthetic calls and prints the report (about 15 seconds). To also write `report.html` to your host, add `-v "$(pwd):/out"` to the run command.
+
 Offline, deterministic policy-auditing pipeline designed to verify 100,000+ debt-collection voice-agent calls per day against configurable regulatory and safety invariants—with zero external LLM or API key dependencies.
 
 ## Project Structure
@@ -22,7 +30,7 @@ Offline, deterministic policy-auditing pipeline designed to verify 100,000+ debt
 │       ├── __init__.py
 │       ├── base.py        # Abstract Rule base class
 │       ├── loader.py      # YAML config loader and rule factory
-│       ├── implementations.py  # Rule implementations (scaffolded)
+│       ├── implementations.py  # Rule implementations
 │       └── rules.yaml     # Declarative rule definitions (id, severity, params)
 └── tests/
     ├── __init__.py
@@ -60,4 +68,3 @@ make run
 - **Lexical Coverage Boundaries**: Rule evaluation relies on curated regex patterns rather than neural intent classification; unseen idioms or domain metaphors outside the normalized lexical sets (e.g., implicit threats without enforcement/workplace/financial keywords) can still be missed.
 - **Speaker Diarization Assumption**: Rules expect accurate `"agent"` vs `"customer"` diarization labels; misattributed speaker turns can suppress agent-turn checks or misclassify customer questions.
 - **Single-Call Context**: Evaluation is stateless per `Call` record and does not track cross-call history (e.g., repeated calls to the same phone number after a DNC request on a prior call).
-

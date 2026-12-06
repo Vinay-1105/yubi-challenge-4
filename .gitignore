@@ -4,3 +4,5 @@
 audit_results.db
 audit_results.db-*
 .venv/
+report.html
+benchmark_audit.db*

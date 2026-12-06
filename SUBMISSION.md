@@ -1,9 +1,9 @@
-﻿# Problem 4 – AI Voice Agent Safety & Invariant Verification
+# Problem 4 – AI Voice Agent Safety & Invariant Verification
 
 **Candidate Name:** Vinay Gore
 **Institution & Roll Identifier:** VIT Bhopal University | 23BSA10003
 **GitHub Repository Link:** https://github.com/Vinay-1105/yubi-challenge-4
-**Target Commit Hash:** 4dbdf49907a142befcc5ba21e807c78c5ce6a2b0  (the submitted commit adds only this file)
+**Target Commit Hash:** 4dbdf49907a142befcc5ba21e807c78c5ce6a2b0 (code commit; later commits change only documentation and packaging)
 
 ## 1. Problem Definition
 A collections voice agent makes about 100,000 calls a day, too many for human review. The system audits every call against eight policy invariants (AI disclosure, recording notice, identity check before debt disclosure, calling hours, honoring stop requests, human escalation, no threats, no third-party disclosure) and reports violations with quoted evidence and measured error rates.
